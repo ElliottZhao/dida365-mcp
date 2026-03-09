@@ -1,0 +1,11 @@
+__pycache__/
+*.py[oc]
+*.egg-info
+.venv/
+.env
+.token.json
+.git/
+.gitignore
+.sisyphus/
+build/
+dist/
